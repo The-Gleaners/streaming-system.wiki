@@ -1,4 +1,6 @@
-// __Sidebar-Gleaners.md
+# Gleaners 
+
+## 리서치 관련
 
 <details>
 <summary>📝 리서치 관련</summary>
