@@ -4,7 +4,7 @@
 - [[ Wiki 사용 방법 | [Rule] Wiki 사용 방법]]
 - [[ 이슈 및 백로그 등록 방법 | [Rule] 이슈 등록 방법]]
 - [[ Code Convention | [Rule] Code Convention]]
-
+- [[ Lombok 사용 제약 | [Rule] Lombok 사용 제약]]
 
 ## 개발기록 
 
