@@ -1,7 +1,7 @@
 ## 페이지 말머리 작성 규칙 
 
-리서치 혹은 PoC 형식의 글 : `[Research]` 추가
-+ e.g) [Research] Kafka 
+리서치 혹은 PoC 형식의 글 : `[Study]` 추가
++ e.g) [Study] Kafka 
 
 개발 아키텍처 관련 개발 기록 관련 글 : `[Dev]` 추가 
 + e.g) [Dev] 아키텍처 
