@@ -1,3 +1,17 @@
+# Gleaners 
+
+## 스트리밍 플랫폼
+
+## 규칙
+
+<details>
+<summary> 아키텍처 관련 </summary>
+<div markdown="1">
+
+</div>
+</details>
+
+
 ## 개발기록 
 
 <details>
