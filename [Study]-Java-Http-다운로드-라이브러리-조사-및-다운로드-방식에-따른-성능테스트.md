@@ -1,0 +1,67 @@
+# 다운로드 라이브러리 조사 
+
+## Java HTTP Client 
+
+참고 : https://www.wiremock.io/post/java-http-client-comparison
+
+우선 서드파티 라이브러리를 제외하고, 자바가 제공해주는 HTTP 클라이언트를 비교 분석하고자하였다. 
+
+### HttpURLConnection 
+
+JDK 1.1 부터 존재한 클라이언트로 아직도 많이 사용되는 클라이언트라고 볼 수 있다.
+
+### 내부 동작 
+
++ URL 객체의 `openConnection()` 메서드를 통해서 커넥션을 맺는다.
+    + 내부적으로는 기본적으로 `URLStreamHandler`를 사용하여 HTTP 혹은 HTTPS에 따라서 invoke가 수행된다.
+
+```java
+
+// java.net.URL
+public URLConnection openConnection() throws java.io.IOException {
+        return handler.openConnection(this);
+}
+
+
+// sun.net.www.protocol.https.Handler (HTTP일 경우 다른 핸들러를 사용한다)
+protected java.net.URLConnection openConnection(URL u, Proxy p)
+        throws IOException {
+        return new HttpsURLConnectionImpl(u, p, this); // 이 메서드를 호출하여 java.net.URLConnection을 리턴한다. 
+}
+```
+
++ 이후 전달받은 `HttpURLConnection`에서 요청된 URL의 데이터를 읽어오기 위해서 `getInputStream()` 메서드를 호출한다. 
+    + 이때, 위에서 생성된 `HttpsURLConnectionImpl`에서 스트림을 가져오면서 스트리밍 처리한다.
+
+```java
+
+// sun.net.www.protocol.http.HttpURLConnection
+  @Override
+    public synchronized InputStream getInputStream() throws IOException {
+        connecting = true;
+        SocketPermission p = URLtoSocketPermission(this.url);
+
+        if (p != null) {
+            try {
+                return AccessController.doPrivilegedWithCombiner(
+                    new PrivilegedExceptionAction<InputStream>() {
+                        public InputStream run() throws IOException {
+                            return getInputStream0();
+                        }
+                    }, null, p
+                );
+            } catch (PrivilegedActionException e) {
+                throw (IOException) e.getException();
+            }
+        } else {
+            return getInputStream0(); // 별도의 SocketPermission이 부여안되어있다면 이 메서드를 통해서 스트림을 가져온다. 
+        }
+    }
+
+
+    private synchronized InputStream getInputStream0() throws IOException {
+      ... (중략) ...
+    }
+```
+
+이렇게 커넥션을 가져오면서 처리된다고 볼 수 있다. 
