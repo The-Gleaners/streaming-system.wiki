@@ -103,9 +103,10 @@ JDK11 이후부터 추가된 클라이언트로 내부적으로 셀렉터로 구
 
 
 즉, 이 클라이언트는 NIO 방식으로 구현되어있다고 보면된다.
-또한, `HttpUrlConnection`과 다르게 내부적으로 `sendAsync()` 메서드를 사용할 때 쓰레드로 처리하기 위한 장치들이 되어있는 모습들을 볼 수 있다.
+`Selector`를 사용함으로써 멀티쓰레드가 아니여도 쓰레드 1개만으로도 논블로킹 처리를 하면서 빠르게 설정이 가능하다. 
 
 <img width="989" alt="Screenshot 2023-04-26 at 22 22 53" src="https://user-images.githubusercontent.com/22961251/234588840-52e6f9af-42f8-4fc6-8cb9-8426e5d0edc5.png">
-<img width="808" alt="Screenshot 2023-04-26 at 22 23 38" src="https://user-images.githubusercontent.com/22961251/234589136-e0d4c2bb-cd36-475a-a29e-cc3daeb52437.png">
 
+
+### HttpClient를 통한 다운로드 테스트
 
