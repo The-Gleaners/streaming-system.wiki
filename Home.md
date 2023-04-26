@@ -4,13 +4,7 @@
 
 ## 규칙
 
-<details>
-<summary> 아키텍처 관련 </summary>
-<div markdown="1">
-
-</div>
-</details>
-
+- [[ Wiki 사용 방법 | Wiki 사용 방법]]
 
 ## 개발기록 
 
