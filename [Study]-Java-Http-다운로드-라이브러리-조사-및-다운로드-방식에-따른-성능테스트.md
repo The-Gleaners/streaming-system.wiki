@@ -31,7 +31,7 @@ protected java.net.URLConnection openConnection(URL u, Proxy p)
 ```
 
 + 이후 전달받은 `HttpURLConnection`에서 요청된 URL의 데이터를 읽어오기 위해서 `getInputStream()` 메서드를 호출한다. 
-    + 이때, 위에서 생성된 `HttpsURLConnectionImpl`에서 스트림을 가져오면서 스트리밍 처리한다.
+    + 이때, chunk-lenght, fixed-length 등이 존재한다면 스트리밍 모드로 동작한다. 
 
 ```java
 
