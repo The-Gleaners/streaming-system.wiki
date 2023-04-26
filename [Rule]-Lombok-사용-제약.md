@@ -22,6 +22,7 @@ JPA 사용시 @ToString으로 인한 순환 참조 조심
 ## 제약 이유
 https://kwonnam.pe.kr/wiki/java/lombok/pitfall
 * 중요한 내용이라 사이트 다운을 대비하여 파일로 백업(크롬으로 열어볼 것): [java_lombok_pitfall [권남].mhtml](https://confluence.wemakeprice.com/pages/viewpage.action?pageId=241160304#)
+
 https://hyoj.github.io/blog/java/basic/lombok/#lombok-annotations-%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD
 https://www.popit.kr/%EC%8B%A4%EB%AC%B4%EC%97%90%EC%84%9C-lombok-%EC%82%AC%EC%9A%A9%EB%B2%95/
 
