@@ -90,3 +90,5 @@ protected java.net.URLConnection openConnection(URL u, Proxy p)
 | 10        | 약 29초               | 29888.33333333         |
 
 
+CPU 코어 수와 같은 쓰레드 수인 10개를 활용할 때 제일 **약 29초** 로 제일 빨랐던 점을 확인할 수 있다.
+
