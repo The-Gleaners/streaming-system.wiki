@@ -65,3 +65,11 @@ protected java.net.URLConnection openConnection(URL u, Proxy p)
 ```
 
 이렇게 커넥션을 가져오면서 처리된다고 볼 수 있다. 
+
+### HttpURLConnection을 통한 다운로드 테스트 
+
+1. 더미데이터 파일 크기 : 800MB
+2. 네트워크 지연을 최소화하기 위해서 CloudFront (No-Cache) 요청으로 수행 
+3. 버퍼크기 메인쓰레드에서 `InputStream`을 100메가씩 청크처리 -> 이후 쓰레드 내부에서 50메가의 버퍼로 처리하도록 수행 
+
+
