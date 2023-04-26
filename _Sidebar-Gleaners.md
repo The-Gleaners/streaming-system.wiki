@@ -2,11 +2,11 @@
 
 ## 규칙 
 
-- [[ Wiki 사용 방법 | Wiki 사용 방법]]
+- [[ Wiki 사용 방법 | [Rule] Wiki 사용 방법]]
 
 ## 개발기록
 
-- [[ 🚀 아키텍처 | 아키텍처]]
+- [[ 🚀 아키텍처 | [Dev] 아키텍처]]
 
 ## 연구실
 
@@ -14,10 +14,10 @@
 <summary>📝 리서치 관련</summary>
 <div markdown="1">
 
-- [[📝 Embedded Redis Spring Boot 3.0 동작 확인 | Embedded Redis Spring Boot 3.0 동작 확인]]
-- [[📝 Embedded MongoDB Spring Boot 3.0 동작 확인 | Embedded MongoDB Spring Boot 3.0 동작 확인]]
-- [[📝 Java File Download 방법 | Java File Download 방법]]
-- [[📝 Java File InputStream | Java File InputStream]]
+- [[📝 Embedded Redis Spring Boot 3.0 동작 확인 | [Study] Embedded Redis Spring Boot 3.0 동작 확인]]
+- [[📝 Embedded MongoDB Spring Boot 3.0 동작 확인 | [Study] Embedded MongoDB Spring Boot 3.0 동작 확인]]
+- [[📝 Java File Download 방법 | [Study] Java File Download 방법]]
+- [[📝 Java File InputStream | [Study] Java File InputStream]]
 
 </div>
 </details>
