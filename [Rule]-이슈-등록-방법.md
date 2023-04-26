@@ -16,3 +16,16 @@
 
 ## 프로젝트에서 카드를 생성 후 이슈로 전환하는 방법 
 
+칸반 보드 하단에 보면 `Add item` 이 존재한다. 이를 토대로 카드를 생성할 수 있다.
+
+![Screenshot 2023-04-26 at 12 01 04](https://user-images.githubusercontent.com/22961251/234456422-9eaefa41-a790-47d4-be06-5adda2088e1d.png)
+![Screenshot 2023-04-26 at 12 01 47](https://user-images.githubusercontent.com/22961251/234456443-9ff0bbcd-bd43-49bc-9f48-6387424b2eb8.png)
+
+이렇게 생성된 카드는 초기에 `Draft` 상태이다.
+
+![Screenshot 2023-04-26 at 12 02 11](https://user-images.githubusercontent.com/22961251/234456518-51cd3bbd-f553-4217-99a9-9bc60f9a9c41.png)
+
+이를 클릭하여 `Convert to issue` 를 눌러서 해당하는 코드베이스의 이슈로 만들 수 있다.
+
+![Screenshot 2023-04-26 at 12 02 49](https://user-images.githubusercontent.com/22961251/234456712-0ade4015-e050-494d-b93d-eda3d242fefa.png)
+
