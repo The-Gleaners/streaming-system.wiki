@@ -10,6 +10,8 @@
 + e.g) [Rule] Wiki 사용 방법
 
 
+## 위키 페이지 등록법
+
 <img width="1267" alt="Screenshot 2023-04-26 at 11 25 00" src="https://user-images.githubusercontent.com/22961251/234450815-1037cca6-9f58-4111-8fc1-a903be35d53a.png">
 
 1. 먼저 위키페이지 우상단에 `new page` 를 클릭하여 컨텐츠를 입력한다. 
