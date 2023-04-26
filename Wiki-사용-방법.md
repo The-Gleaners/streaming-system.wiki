@@ -6,8 +6,8 @@
 
 2. 컨텐츠 입력을 완료하였으면, Wiki Home과 Custom Sidebar를 수정한다.
 
-    + Wiki Home 수정 
++ 2.1 Wiki Home 수정 
 
 <img width="1280" alt="Screenshot 2023-04-26 at 11 29 57" src="https://user-images.githubusercontent.com/22961251/234451474-7a7946ab-f056-4d61-aa49-bdef43b8d828.png">
 
-    + Wiki Custom Sidebar 수정
++ 2.2 Wiki Custom Sidebar 수정
