@@ -21,6 +21,8 @@
 - [[📝 Embedded Redis Spring Boot 3.0 동작 확인 | Embedded Redis Spring Boot 3.0 동작 확인]]
 - [[📝 Embedded MongoDB Spring Boot 3.0 동작 확인 | Embedded MongoDB Spring Boot 3.0 동작 확인]]
 - [[📝 Java File Download 방법 | Java File Download 방법]]
+- [[📝 Java File InputStream | Java File InputStream]]
+
 
 
 </div>
