@@ -1,3 +1,15 @@
+## 페이지 말머리 작성 규칙 
+
+리서치 혹은 PoC 형식의 글 : `[Research]` 추가
++ e.g) [Research] Kafka 
+
+개발 아키텍처 관련 개발 기록 관련 글 : `[Dev]` 추가 
++ e.g) [Dev] 아키텍처 
+
+규칙 관련 글 : `[Rule]` 추가 
++ e.g) [Rule] Wiki 사용 방법
+
+
 <img width="1267" alt="Screenshot 2023-04-26 at 11 25 00" src="https://user-images.githubusercontent.com/22961251/234450815-1037cca6-9f58-4111-8fc1-a903be35d53a.png">
 
 1. 먼저 위키페이지 우상단에 `new page` 를 클릭하여 컨텐츠를 입력한다. 
