@@ -1,6 +1,8 @@
 # Gleaners 
 
-## Labatory
+## 개발기록
+
+## 연구실
 
 <details>
 <summary>📝 리서치 관련</summary>
