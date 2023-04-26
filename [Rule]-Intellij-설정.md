@@ -6,7 +6,7 @@
 * Preferences 창에서 "encoding"으로 검색하여 모든 관련 항목을 UTF-8로 바꾼다.
 대소문자 가리지 않고 코드 자동완성하기
 * Preferences 창 > Editor > General > Code Completion > Match case 체크 해제
-## Code Style
+## Code Style ()
 xml파일을 다운받아 import 하면 한번에 적용 가능합니다.
 ![image](https://user-images.githubusercontent.com/57680153/234500708-e52fcd43-8235-46fa-8cb6-e1fa4f697945.png)
 
