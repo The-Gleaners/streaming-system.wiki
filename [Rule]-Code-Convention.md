@@ -1,5 +1,8 @@
 ## 개요
-몇가지를 제외한 대부분 경우는 sun의 java code convention를 따른다. https://www.oracle.com/technetwork/java/codeconvtoc-136057.html (무려 1999년도에 만들어진 문서)
+몇가지를 제외한 대부분 경우는 sun의 java code convention를 따른다. 
+https://www.oracle.com/technetwork/java/codeconvtoc-136057.html (무려 1999년도에 만들어진 문서)
+
++ CodeStyle.xml 다운로드 (https://dgdeu18iqgapt.cloudfront.net/gleaners.xml)
 
 ## 코드 컨벤션
 아래 설명에 대한 intellij 설정은 문서 참조
