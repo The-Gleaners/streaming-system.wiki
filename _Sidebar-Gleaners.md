@@ -22,7 +22,7 @@
 - [[📝 Embedded MongoDB Spring Boot 3.0 동작 확인 | [Study] Embedded MongoDB Spring Boot 3.0 동작 확인]]
 - [[📝 Java File Download 방법 | [Study] Java File Download 방법]]
 - [[📝 Java File InputStream | [Study] Java File InputStream]]
-- [[📝 docker compse 해석] | [Study] docker compse 해석]]
+- [[📝 docker compse 해석 | [Study] docker compse 해석]]
 
 </div>
 </details>
